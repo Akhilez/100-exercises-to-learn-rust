@@ -11,4 +11,10 @@ mod tests {
     fn case() {
         assert_eq!(compute(1, 2), 9);
     }
+
+    #[test]
+    fn case2() {
+        println!("Max of u32 is: {}", u32::MAX)
+        // cargo test -- --nocapture
+    }
 }

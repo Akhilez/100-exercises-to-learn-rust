@@ -33,4 +33,16 @@ mod tests {
     fn case3() {
         assert_eq!(speed(10, 31, 10), 2);
     }
+
+    #[test]
+    fn case4() {
+        let number = 9;
+        let message = if number < 5 {
+            "smaller than 5"
+        } else {
+            // &String::new()
+            "larger than 5"
+        };
+        println!("Message is {message}");
+    }
 }
